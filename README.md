@@ -6,12 +6,10 @@
 
 [Website](https://양수영.com) · [GitHub](https://github.com/Swimming-Yang) · [solved.ac](https://solved.ac/profile/pescatory)
 
-</div>
-
 ## Tech Stack
 
 | Category | Technologies |
-| :--- | :--- |
+| :---: | :---: |
 | Languages | C#, C++ |
 | Windows Desktop | .NET, WPF |
 | Databases | Microsoft SQL Server, MySQL |
@@ -21,7 +19,7 @@
 ## Experience & Education
 
 | Period | Organization | Role / Program |
-| :--- | :--- | :--- |
+| :---: | :---: | :---: |
 | Apr 2026 – Present | SOLETOP | Application Software Developer |
 | 2025 – 2026 | Samsung SSAFY | 14th Cohort, Java Track |
 | 2022 – 2025 | AIONE Lab | Head of Research Lab |
@@ -31,3 +29,5 @@
 ## Problem Solving
 
 [![pescatory on solved.ac](https://mazassumnida.wtf/api/v2/generate_badge?boj=pescatory)](https://solved.ac/profile/pescatory)
+
+</div>
