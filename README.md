@@ -30,8 +30,8 @@ EGSE · Test Equipment · Hardware Integration
 
 ## Problem Solving
 
-| Java · pescatory | C++ · swimmingyang |
+| Java · pescatory | C++ · ysw1mst |
 | :---: | :---: |
-| [![pescatory (Java)](https://mazassumnida.wtf/api/v2/generate_badge?boj=pescatory)](https://solved.ac/profile/pescatory) | [!ysw1mst (C++)](https://mazassumnida.wtf/api/v2/generate_badge?boj=swimmingyang)](https://solved.ac/profile/ysw1mst) |
+| [![pescatory (Java)](https://mazassumnida.wtf/api/v2/generate_badge?boj=pescatory)](https://solved.ac/profile/pescatory) | [![ysw1mst (C++)](https://mazassumnida.wtf/api/v2/generate_badge?boj=ysw1mst)](https://solved.ac/u/ysw1mst) |
 
 </div>
